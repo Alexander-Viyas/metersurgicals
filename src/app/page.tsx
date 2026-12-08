@@ -303,6 +303,22 @@ export default function Home() {
       tagline.textContent = "SAVING LIVES";
       copy.append(name, tagline);
       headerBrand.replaceChildren(logo, copy);
+      const hero = document.getElementById("hero");
+      if (hero) {
+        const updateBrandColor = () => {
+          headerBrand.classList.toggle(
+            "meter-home-brand--scrolled",
+            hero.getBoundingClientRect().bottom <= 0,
+          );
+        };
+        updateBrandColor();
+        window.addEventListener("scroll", updateBrandColor, { passive: true });
+        window.addEventListener("resize", updateBrandColor);
+        cleanups.push(() => {
+          window.removeEventListener("scroll", updateBrandColor);
+          window.removeEventListener("resize", updateBrandColor);
+        });
+      }
     }
     document.querySelectorAll<HTMLElement>(".framer-3mmeed").forEach((stats) => {
       stats.replaceChildren();
