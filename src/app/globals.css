@@ -10795,8 +10795,8 @@ img[src*="POpTLGuLzTuWYxuEYrRGJD678"] {
 .meter-home-brand img,.meter-home-footer-brand img{display:block;width:44px;height:44px;object-fit:contain}
 .meter-home-brand img{width:62px;height:62px}
 .meter-home-brand-copy{display:grid;gap:3px;line-height:1.15}
-.meter-home-brand-copy b{color:#fff;font-size:17px;font-weight:700;letter-spacing:.04em;transition:color .2s ease}
-.meter-home-brand-copy small{color:#d8edf2;font-size:11px;letter-spacing:.16em;transition:color .2s ease}
+.meter-home-brand-copy b{color:#fff;font:italic 400 18px/1.1 "Instrument Serif",Georgia,serif;letter-spacing:.03em;transition:color .2s ease}
+.meter-home-brand-copy small{color:#d8edf2;font:italic 400 11px/1.1 "Instrument Serif",Georgia,serif;letter-spacing:.13em;transition:color .2s ease}
 .meter-home-brand--scrolled .meter-home-brand-copy b{color:#183044}
 .meter-home-brand--scrolled .meter-home-brand-copy small{color:#397b94}
 .meter-home-footer-brand{margin:20px auto 0!important;grid-column:1/-1!important}
